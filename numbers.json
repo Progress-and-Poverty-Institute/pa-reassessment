@@ -1,0 +1,184 @@
+{
+  "as_of": "2026-12-14",
+  "raw": {
+    "as_of": "2026-12-14",
+    "rolls": {
+      "counties_in_scope": 66,
+      "parcels_in_scope": 5385879,
+      "dated": 50,
+      "older_than_20": 25,
+      "older_than_10": 36,
+      "median_age": 20.5,
+      "oldest_county": "Franklin",
+      "oldest_year": 1961,
+      "reference_year": 2026
+    },
+    "age_bands": {
+      "0-4": {
+        "median_cod": 15.4,
+        "county_years": 47,
+        "cod_le_15": 0.447
+      },
+      "5-9": {
+        "median_cod": 15.38,
+        "county_years": 54,
+        "cod_le_15": 0.463
+      },
+      "10-19": {
+        "median_cod": 21.88,
+        "county_years": 131,
+        "cod_le_15": 0.183
+      },
+      "20-29": {
+        "median_cod": 22.165,
+        "county_years": 102,
+        "cod_le_15": 0.157
+      },
+      "30+": {
+        "median_cod": 35.135,
+        "county_years": 144,
+        "cod_le_15": 0.042
+      }
+    },
+    "resets": {
+      "n": 9,
+      "fell": 9,
+      "median_change": -9.38,
+      "separated": 8,
+      "first_year": 2016
+    },
+    "iaao_cod_max": 15.0,
+    "burden": {
+      "year": 2023,
+      "misallocated_usd": 2204095227,
+      "levy_usd": 21116504040,
+      "share": 0.1044,
+      "counties": 66,
+      "levels": {
+        "school_district": {
+          "misallocated_usd": 1570551673.5534456
+        },
+        "county": {
+          "misallocated_usd": 373922767.1704767
+        },
+        "municipality": {
+          "misallocated_usd": 259620786.15587595
+        }
+      },
+      "calibration_recovered": 0.652
+    },
+    "cost": {
+      "first_low": 272967000,
+      "first_central": 340916000,
+      "first_high": 415936000,
+      "catch_up_counties": 45,
+      "repeat_in_house": 49602000,
+      "repeat_contracted": 213283000,
+      "repeat_in_house_per_year": 9920400,
+      "repeat_contracted_per_year": 42656600,
+      "median_county_first": 3119000,
+      "rate_in_house": 9.21,
+      "rate_contracted_low": 34.84,
+      "rate_contracted_high": 39.6,
+      "rate_catch_up_low": 57.39,
+      "rate_catch_up_high": 100.0
+    },
+    "duration": {
+      "n": 14,
+      "min": 3,
+      "max": 4
+    },
+    "pace": {
+      "required": 1077175,
+      "recent_mean": 100055,
+      "peak": 880501,
+      "peak_year": 2013,
+      "catch_up_mult_low": 5.0,
+      "catch_up_mult_high": 7.8
+    },
+    "vendors": {
+      "since": 2013,
+      "contracts": 19,
+      "tyler": 9,
+      "vision": 8
+    },
+    "sweep": {
+      "counties": 35,
+      "under_way": [
+        "Crawford"
+      ],
+      "refused": 6
+    },
+    "court_ordered": {
+      "counties": [
+        "Allegheny",
+        "Crawford"
+      ],
+      "year": 2026
+    }
+  },
+  "fmt": {
+    "counties_in_scope": "66",
+    "parcels_in_scope": "5.4 million",
+    "dated": "50",
+    "older_than_20": "25",
+    "older_than_10": "36",
+    "median_age": "20",
+    "oldest_county": "Franklin",
+    "oldest_year": "1961",
+    "iaao_cod_max": "15",
+    "resets_n": "9",
+    "resets_fell": "9",
+    "resets_drop": "9.4",
+    "burden_year": "2023",
+    "burden_usd": "$2.2 billion",
+    "burden_big": "$2.2B",
+    "burden_levy": "$21.1 billion",
+    "burden_share": "10%",
+    "burden_school": "$1.6 billion",
+    "burden_county": "$374 million",
+    "burden_muni": "$260 million",
+    "first_low": "$273 million",
+    "first_high": "$416 million",
+    "first_central": "$341 million",
+    "catch_up_counties": "45",
+    "repeat_in_house": "$50 million",
+    "repeat_contracted": "$213 million",
+    "repeat_in_house_yr": "$10 million",
+    "repeat_contracted_yr": "$43 million",
+    "first_low_yr": "$55 million",
+    "first_high_yr": "$83 million",
+    "median_county_first": "$3.1 million",
+    "rate_in_house": "$9",
+    "rate_contracted": "$35\u201340",
+    "rate_catch_up": "$57\u2013100",
+    "duration": "3 to 4",
+    "duration_n": "14",
+    "pace_required": "1.08 million",
+    "pace_recent": "100,000",
+    "pace_peak": "880,000",
+    "pace_since": "2015",
+    "steb_years": "2015\u20132024",
+    "reset_from": "2016",
+    "dollars_year": "2026",
+    "pace_peak_year": "2013",
+    "pace_mult": "5 to 8",
+    "vendor_since": "2013",
+    "vendor_contracts": "19",
+    "vendor_two": "17",
+    "sweep_counties": "35",
+    "court_year": "2026",
+    "shift_ratio": "50",
+    "calibration": "65%",
+    "cod_0": "15",
+    "band_0": "Under 5 years",
+    "cod_1": "15",
+    "band_1": "5 to 9",
+    "cod_2": "22",
+    "band_2": "10 to 19",
+    "cod_3": "22",
+    "band_3": "20 to 29",
+    "cod_4": "35",
+    "band_4": "30 or more"
+  }
+}
